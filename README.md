@@ -2,7 +2,7 @@
 
 **Português** · [English](#english) · [Deutsch](#deutsch) · [Español](#español)
 
-Crie etiquetas animadas de animais (nome comum, nome científico, status de conservação da IUCN e a pegada do animal) para usar em qualquer editor de vídeo: DaVinci Resolve, Premiere, Final Cut, CapCut… Você descreve o estilo que quer, escolhe entre 10 opções, refina até ficar do seu gosto e o programa gera uma etiqueta para cada animal, em Full HD, 2K ou 4K. Gratuito, funciona no seu computador.
+Crie etiquetas animadas de animais (nome comum, nome científico e status de conservação da IUCN) para usar em qualquer editor de vídeo: DaVinci Resolve, Premiere, Final Cut, CapCut… Você escolhe um dos 30 temas prontos (ou descreve o estilo que quer e refina até ficar do seu gosto) e o programa gera uma etiqueta para cada animal, em Full HD, 2K ou 4K. Gratuito, funciona no seu computador.
 
 ## Instalar (Windows 10 ou 11)
 
@@ -22,7 +22,7 @@ irm https://raw.githubusercontent.com/brazilianwildcats/wildtag-studio-beta/main
 
 ## English
 
-Make animated wildlife labels (common name, scientific name, IUCN conservation status and the animal's footprint) for any video editor: DaVinci Resolve, Premiere, Final Cut, CapCut… Describe the style you want, pick from 10 options, refine it until you like it, and the program makes one label per animal in Full HD, 2K or 4K. Free, runs on your own computer.
+Make animated wildlife labels (common name, scientific name and IUCN conservation status) for any video editor: DaVinci Resolve, Premiere, Final Cut, CapCut… Pick one of 30 ready-made themes (or describe the style you want and refine it until you like it), and the program makes one label per animal in Full HD, 2K or 4K. Free, runs on your own computer.
 
 ### Install (Windows 10 or 11)
 
@@ -42,7 +42,7 @@ irm https://raw.githubusercontent.com/brazilianwildcats/wildtag-studio-beta/main
 
 ## Deutsch
 
-Erstelle animierte Tier-Labels (deutscher Name, wissenschaftlicher Name, IUCN-Gefährdungsstatus und die Fußspur des Tieres) für jedes Schnittprogramm: DaVinci Resolve, Premiere, Final Cut, CapCut… Beschreibe den gewünschten Stil, wähle aus 10 Vorschlägen, verfeinere ihn, bis er dir gefällt, und das Programm erzeugt ein Label pro Tier in Full HD, 2K oder 4K. Kostenlos, läuft auf deinem eigenen Computer.
+Erstelle animierte Tier-Labels (deutscher Name, wissenschaftlicher Name und IUCN-Gefährdungsstatus) für jedes Schnittprogramm: DaVinci Resolve, Premiere, Final Cut, CapCut… Wähle eines von 30 fertigen Themen (oder beschreibe den gewünschten Stil und verfeinere ihn, bis er dir gefällt), und das Programm erzeugt ein Label pro Tier in Full HD, 2K oder 4K. Kostenlos, läuft auf deinem eigenen Computer.
 
 ### Installieren (Windows 10 oder 11)
 
@@ -62,7 +62,7 @@ irm https://raw.githubusercontent.com/brazilianwildcats/wildtag-studio-beta/main
 
 ## Español
 
-Crea etiquetas animadas de animales (nombre común, nombre científico, estado de conservación de la UICN y la huella del animal) para cualquier editor de video: DaVinci Resolve, Premiere, Final Cut, CapCut… Describe el estilo que quieres, elige entre 10 opciones, afínalo hasta que te guste y el programa genera una etiqueta por animal en Full HD, 2K o 4K. Gratis, funciona en tu propia computadora.
+Crea etiquetas animadas de animales (nombre común, nombre científico y estado de conservación de la UICN) para cualquier editor de video: DaVinci Resolve, Premiere, Final Cut, CapCut… Elige uno de los 30 temas listos (o describe el estilo que quieres y afínalo hasta que te guste) y el programa genera una etiqueta por animal en Full HD, 2K o 4K. Gratis, funciona en tu propia computadora.
 
 ### Instalar (Windows 10 u 11)
 
