@@ -1,10 +1,10 @@
 {
- "versao": "0.1.2",
+ "versao": "0.1.3",
  "data": "2026-12-06",
  "novidades": {
-  "pt": "Animação nova com a Anime.js (licença livre MIT): os mesmos movimentos, e as linhas dos ícones agora se desenham aos poucos. Entradas bem diferentes (abre, sobe de baixo, surge crescendo); uma pasta por formato; etiquetas prontas não são refeitas (✓ e Refazer); transparência vale para o fundo inteiro; barra de tempo afastada do nome; botão Gerar as etiquetas grande e destacado; escolha do idioma em destaque; tamanho no vídeo Pequeno · Médio · Grande.",
-  "en": "New animation with Anime.js (free MIT license): the same movements, and icon lines now draw in gradually. Very different entrances (opens, rises from below, grows in); one folder per format; finished labels are not redone (✓ and Redo); transparency applies to the whole background; time bar moved away from the name; big highlighted Make the labels button; highlighted language selector; size in the video Small · Medium · Large.",
-  "de": "Neue Animation mit Anime.js (freie MIT-Lizenz): dieselben Bewegungen, und die Linien der Symbole zeichnen sich jetzt nach und nach. Sehr unterschiedliche Auftritte (öffnet, steigt von unten auf, wächst heran); ein Ordner pro Format; fertige Etiketten werden nicht neu erstellt (✓ und Neu erstellen); Transparenz gilt für den ganzen Hintergrund; Zeitleiste vom Namen abgerückt; großer, hervorgehobener Knopf zum Erstellen; Sprachauswahl hervorgehoben; Größe im Video Klein · Mittel · Groß.",
-  "es": "Animación nueva con Anime.js (licencia libre MIT): los mismos movimientos, y las líneas de los íconos ahora se dibujan poco a poco. Entradas muy distintas (abre, sube desde abajo, surge creciendo); una carpeta por formato; las etiquetas listas no se rehacen (✓ y Rehacer); la transparencia vale para todo el fondo; barra de tiempo separada del nombre; botón de generar grande y destacado; selector de idioma destacado; tamaño en el video Pequeño · Mediano · Grande."
+  "pt": "Barra de tempo: no tamanho completo, o SPECIES não encosta mais na linha de cima; a barra aparece sempre e o fundo da etiqueta fica transparente na prévia.",
+  "en": "Time bar: in the full size, SPECIES no longer touches the top line; the bar always shows and the label background stays transparent in the preview.",
+  "de": "Zeitleiste: In voller Größe berührt SPECIES die obere Linie nicht mehr; die Leiste ist immer sichtbar und der Hintergrund der Etikette bleibt in der Vorschau transparent.",
+  "es": "Barra de tiempo: en el tamaño completo, SPECIES ya no toca la línea de arriba; la barra siempre aparece y el fondo de la etiqueta queda transparente en la vista previa."
  }
 }
