@@ -282,9 +282,9 @@ try {
         $menu = Join-Path ([Environment]::GetFolderPath('Programs')) 'WildTag Studio'
         New-Item -ItemType Directory -Force $menu | Out-Null
         $nomeAtualizar = T 'Atualizar WildTag Studio' 'Update WildTag Studio' 'WildTag Studio aktualisieren' 'Actualizar WildTag Studio'
-        foreach ($l in @(@([Environment]::GetFolderPath('Desktop'), 'WildTag Studio', $abrir), @($menu, 'WildTag Studio', $abrir), @($menu, $nomeAtualizar, $atualizar))) {
-            $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
-            $k.TargetPath = $l[2]; $k.WorkingDirectory = (Split-Path $l[2]); $k.IconLocation = $icone; $k.WindowStyle = 1; $k.Save()   # janela normal, como o Editor Trail Cam
+        foreach ($atalho in @(@([Environment]::GetFolderPath('Desktop'), 'WildTag Studio', $abrir), @($menu, 'WildTag Studio', $abrir), @($menu, $nomeAtualizar, $atualizar))) {
+            $k = $sh.CreateShortcut((Join-Path $atalho[0] ($atalho[1] + '.lnk')))
+            $k.TargetPath = $atalho[2]; $k.WorkingDirectory = (Split-Path $atalho[2]); $k.IconLocation = $icone; $k.WindowStyle = 1; $k.Save()   # janela normal, como o Editor Trail Cam
         }
         Ok 'atalho na área de trabalho e no menu Iniciar' 'shortcut on the desktop and in the Start menu' 'Verknüpfung auf dem Desktop und im Startmenü' 'acceso directo en el escritorio y en el menú Inicio'
     }
