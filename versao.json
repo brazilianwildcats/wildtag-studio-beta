@@ -1,10 +1,10 @@
 {
- "versao": "0.1.4",
+ "versao": "0.1.5",
  "data": "2026-12-06",
  "novidades": {
-  "pt": "Traduções revisadas: alemão com um termo só para cada coisa (Label, erstellen, Fläche) e frases mais naturais; pequenos acertos no inglês.",
-  "en": "Reviewed translations: German now uses one term for each thing and reads more naturally; small fixes in English.",
-  "de": "Überarbeitete Übersetzung: ein Begriff für jede Sache (Label, erstellen, Fläche) und natürlichere Sätze; kleine Korrekturen im Englischen.",
-  "es": "Traducciones revisadas: el alemán usa un solo término para cada cosa y suena más natural; pequeños ajustes en inglés."
+  "pt": "Os temas agora ficam na pasta \"User data\\Themes\" (o mesmo nome em todos os idiomas). Ao abrir, o programa copia sozinho os temas da pasta antiga \"Dados do usuário\", que fica como cópia de segurança. As mensagens não mostram mais caminhos e há o botão \"Abrir a pasta dos temas\".",
+  "en": "Themes now live in the \"User data\\Themes\" folder (same name in every language). On first start the program copies your themes from the old \"Dados do usuário\" folder, which is kept as a backup. Messages no longer show folder paths, and there is an \"Open the themes folder\" button.",
+  "de": "Themen liegen jetzt im Ordner \"User data\\Themes\" (gleicher Name in allen Sprachen). Beim ersten Start kopiert das Programm deine Themen aus dem alten Ordner \"Dados do usuário\", der als Sicherung bleibt. Meldungen zeigen keine Ordnerpfade mehr, und es gibt den Knopf \"Themen-Ordner öffnen\".",
+  "es": "Los temas ahora están en la carpeta \"User data\\Themes\" (mismo nombre en todos los idiomas). Al abrir, el programa copia tus temas de la carpeta antigua \"Dados do usuário\", que queda como copia de seguridad. Los mensajes ya no muestran rutas y hay un botón \"Abrir la carpeta de temas\"."
  }
 }

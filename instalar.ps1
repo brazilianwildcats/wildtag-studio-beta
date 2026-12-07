@@ -6,7 +6,7 @@
 #
 #  Instala em C:\WildTag Studio (ou noutra unidade), SEM administrador e SEM o winget: Python, Node.js e ffmpeg
 #  são cópias portáteis dentro da pasta do programa ("ferramentas"), baixadas das páginas oficiais.
-#  Na atualização troca só os arquivos do programa: "Dados do usuário" (temas) e "Etiquetas" nunca são tocados.
+#  Na atualização troca só os arquivos do programa: "User data" (temas; até a 0.1.4 "Dados do usuário", que fica como cópia) e "Etiquetas" nunca são tocados.
 # =====================================================================================================
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -244,7 +244,7 @@ try {
         Get-ChildItem (Join-Path $PASTA 'Versões anteriores') -Directory | Where-Object { $_.Name -ne $manVelho.versao } | Remove-Item -Recurse -Force
     }
     foreach ($f in $arqNovos) {
-        if ($f.StartsWith('Dados do usu') -or $f.StartsWith('Etiquetas/') -or $f.StartsWith('ferramentas/')) { continue }
+        if ($f.StartsWith('User data/') -or $f.StartsWith('Dados do usu') -or $f.StartsWith('Etiquetas/') -or $f.StartsWith('ferramentas/')) { continue }
         $dst = Join-Path $PASTA $f
         New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
         Copy-Item -LiteralPath (Join-Path $novoDir $f) -Destination $dst -Force
@@ -252,11 +252,11 @@ try {
     Copy-Item -LiteralPath (Join-Path $novoDir 'manifesto.json') -Destination $manVelhoP -Force
     $setNovos = New-Object 'System.Collections.Generic.HashSet[string]' (, [string[]]$arqNovos)
     foreach ($f in $arqVelhos) {   # arquivos que saíram do programa (nunca o que a pessoa criou)
-        if (-not $setNovos.Contains($f) -and -not $f.StartsWith('Dados do usu') -and -not $f.StartsWith('Etiquetas/')) {
+        if (-not $setNovos.Contains($f) -and -not $f.StartsWith('User data/') -and -not $f.StartsWith('Dados do usu') -and -not $f.StartsWith('Etiquetas/')) {
             $p = Join-Path $PASTA $f; if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
         }
     }
-    foreach ($d in 'Dados do usuário\Temas', 'Etiquetas') { New-Item -ItemType Directory -Force (Join-Path $PASTA $d) | Out-Null }
+    foreach ($d in 'User data\Themes', 'Etiquetas') { New-Item -ItemType Directory -Force (Join-Path $PASTA $d) | Out-Null }
     if (-not $env:WTS_PASTA) { New-Item -Path $REG -Force | Out-Null; Set-ItemProperty -Path $REG -Name 'Pasta' -Value $PASTA }
     Ok "programa em $PASTA" "program in $PASTA" "Programm in $PASTA" "programa en $PASTA"
 
