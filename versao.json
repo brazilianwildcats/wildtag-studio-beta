@@ -1,10 +1,10 @@
 {
- "versao": "0.1.6",
+ "versao": "0.1.7",
  "data": "2026-12-07",
  "novidades": {
-  "pt": "A busca de animais funciona em Windows novo (antes dizia 'sem internet'); textos do fim da instalação não se repetem mais.",
-  "en": "Animal search works on a fresh Windows (it used to say 'no internet'); the installer's final messages no longer repeat.",
-  "de": "Die Tiersuche funktioniert auf einem neuen Windows (vorher hieß es 'kein Internet'); die Abschlusstexte der Installation wiederholen sich nicht mehr.",
-  "es": "La búsqueda de animales funciona en un Windows nuevo (antes decía 'sin internet'); los textos finales de la instalación ya no se repiten."
+  "pt": "No MP4 com fundo de cor (chroma key), o nome da cor no arquivo sai no idioma do programa.",
+  "en": "In the MP4 with a colored background (chroma key), the color in the file name is now in the program's language.",
+  "de": "Beim MP4 mit Farbhintergrund (Chroma Key) steht die Farbe im Dateinamen jetzt in der Sprache des Programms.",
+  "es": "En el MP4 con fondo de color (chroma key), el color en el nombre del archivo sale en el idioma del programa."
  }
 }
