@@ -1,10 +1,10 @@
 {
- "versao": "0.1.3",
+ "versao": "0.1.4",
  "data": "2026-12-06",
  "novidades": {
-  "pt": "Barra de tempo: no tamanho completo, o SPECIES não encosta mais na linha de cima; a barra aparece sempre e o fundo da etiqueta fica transparente na prévia.",
-  "en": "Time bar: in the full size, SPECIES no longer touches the top line; the bar always shows and the label background stays transparent in the preview.",
-  "de": "Zeitleiste: In voller Größe berührt SPECIES die obere Linie nicht mehr; die Leiste ist immer sichtbar und der Hintergrund der Etikette bleibt in der Vorschau transparent.",
-  "es": "Barra de tiempo: en el tamaño completo, SPECIES ya no toca la línea de arriba; la barra siempre aparece y el fondo de la etiqueta queda transparente en la vista previa."
+  "pt": "Traduções revisadas: alemão com um termo só para cada coisa (Label, erstellen, Fläche) e frases mais naturais; pequenos acertos no inglês.",
+  "en": "Reviewed translations: German now uses one term for each thing and reads more naturally; small fixes in English.",
+  "de": "Überarbeitete Übersetzung: ein Begriff für jede Sache (Label, erstellen, Fläche) und natürlichere Sätze; kleine Korrekturen im Englischen.",
+  "es": "Traducciones revisadas: el alemán usa un solo término para cada cosa y suena más natural; pequeños ajustes en inglés."
  }
 }
