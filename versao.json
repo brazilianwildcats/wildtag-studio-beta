@@ -1,10 +1,10 @@
 {
- "versao": "0.1.1",
+ "versao": "0.1.2",
  "data": "2026-12-06",
  "novidades": {
-  "pt": "Tela nova, igual à do Editor Trail Cam: os 30 temas prontos em grupos, tamanho minimalista ou completo, cores e prévia com fotos de câmera de trilha de dia e de noite. No fim da página, crie o seu tema ou refine o escolhido. O selo mostra o ícone do tema.",
-  "en": "New screen: the 30 ready-made themes in groups, minimalist or full size, colors and a preview over day and night trail camera photos. At the bottom of the page, create your own theme or refine the chosen one. The badge shows the theme's icon.",
-  "de": "Neue Oberfläche: die 30 fertigen Themen in Gruppen, minimalistische oder volle Größe, Farben und Vorschau über Wildkamera-Fotos bei Tag und Nacht. Unten auf der Seite ein eigenes Thema gestalten oder das gewählte verfeinern. Das Siegel zeigt das Symbol des Themas.",
-  "es": "Pantalla nueva: los 30 temas listos en grupos, tamaño minimalista o completo, colores y vista previa sobre fotos de cámara trampa de día y de noche. Al final de la página, crea tu tema o afina el elegido. El sello muestra el ícono del tema."
+  "pt": "Animação nova com a Anime.js (licença livre MIT): os mesmos movimentos, e as linhas dos ícones agora se desenham aos poucos. Entradas bem diferentes (abre, sobe de baixo, surge crescendo); uma pasta por formato; etiquetas prontas não são refeitas (✓ e Refazer); transparência vale para o fundo inteiro; barra de tempo afastada do nome; botão Gerar as etiquetas grande e destacado; escolha do idioma em destaque; tamanho no vídeo Pequeno · Médio · Grande.",
+  "en": "New animation with Anime.js (free MIT license): the same movements, and icon lines now draw in gradually. Very different entrances (opens, rises from below, grows in); one folder per format; finished labels are not redone (✓ and Redo); transparency applies to the whole background; time bar moved away from the name; big highlighted Make the labels button; highlighted language selector; size in the video Small · Medium · Large.",
+  "de": "Neue Animation mit Anime.js (freie MIT-Lizenz): dieselben Bewegungen, und die Linien der Symbole zeichnen sich jetzt nach und nach. Sehr unterschiedliche Auftritte (öffnet, steigt von unten auf, wächst heran); ein Ordner pro Format; fertige Etiketten werden nicht neu erstellt (✓ und Neu erstellen); Transparenz gilt für den ganzen Hintergrund; Zeitleiste vom Namen abgerückt; großer, hervorgehobener Knopf zum Erstellen; Sprachauswahl hervorgehoben; Größe im Video Klein · Mittel · Groß.",
+  "es": "Animación nueva con Anime.js (licencia libre MIT): los mismos movimientos, y las líneas de los íconos ahora se dibujan poco a poco. Entradas muy distintas (abre, sube desde abajo, surge creciendo); una carpeta por formato; las etiquetas listas no se rehacen (✓ y Rehacer); la transparencia vale para todo el fondo; barra de tiempo separada del nombre; botón de generar grande y destacado; selector de idioma destacado; tamaño en el video Pequeño · Mediano · Grande."
  }
 }

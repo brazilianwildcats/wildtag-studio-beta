@@ -284,7 +284,7 @@ try {
         $nomeAtualizar = T 'Atualizar WildTag Studio' 'Update WildTag Studio' 'WildTag Studio aktualisieren' 'Actualizar WildTag Studio'
         foreach ($l in @(@([Environment]::GetFolderPath('Desktop'), 'WildTag Studio', $abrir), @($menu, 'WildTag Studio', $abrir), @($menu, $nomeAtualizar, $atualizar))) {
             $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
-            $k.TargetPath = $l[2]; $k.WorkingDirectory = (Split-Path $l[2]); $k.IconLocation = $icone; $k.WindowStyle = 7; $k.Save()
+            $k.TargetPath = $l[2]; $k.WorkingDirectory = (Split-Path $l[2]); $k.IconLocation = $icone; $k.WindowStyle = 1; $k.Save()   # janela normal, como o Editor Trail Cam
         }
         Ok 'atalho na área de trabalho e no menu Iniciar' 'shortcut on the desktop and in the Start menu' 'Verknüpfung auf dem Desktop und im Startmenü' 'acceso directo en el escritorio y en el menú Inicio'
     }
@@ -295,7 +295,7 @@ try {
     Linha
     Diz 'Para abrir: dois cliques em "WildTag Studio" na área de trabalho.' 'To open: double-click "WildTag Studio" on the desktop.' 'Zum Öffnen: Doppelklick auf „WildTag Studio“ auf dem Desktop.' 'Para abrir: doble clic en "WildTag Studio" en el escritorio.'
     Diz 'Para atualizar: cole o mesmo comando de novo.' 'To update: paste the same command again.' 'Zum Aktualisieren: denselben Befehl erneut einfügen.' 'Para actualizar: pega el mismo comando de nuevo.'
-    if (-not $SEM_PERGUNTAS -and (Pergunta (T 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?' '¿Abrir el programa ahora?'))) { Start-Process $abrir -WorkingDirectory $PASTA -WindowStyle Minimized }
+    if (-not $SEM_PERGUNTAS -and (Pergunta (T 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?' '¿Abrir el programa ahora?'))) { Start-Process $abrir -WorkingDirectory $PASTA }
 }
 catch {
     if ($_.Exception.Message -ne 'parou') {
