@@ -1,10 +1,10 @@
 {
- "versao": "0.1.7",
- "data": "2026-12-07",
+ "versao": "0.1.8",
+ "data": "2026-12-10",
  "novidades": {
-  "pt": "No MP4 com fundo de cor (chroma key), o nome da cor no arquivo sai no idioma do programa.",
-  "en": "In the MP4 with a colored background (chroma key), the color in the file name is now in the program's language.",
-  "de": "Beim MP4 mit Farbhintergrund (Chroma Key) steht die Farbe im Dateinamen jetzt in der Sprache des Programms.",
-  "es": "En el MP4 con fondo de color (chroma key), el color en el nombre del archivo sale en el idioma del programa."
+  "pt": "Novo grupo Saarland (Sarre), Alemanha: 5 temas com fotos reais no selo (duas lontras-europeias, Saarschleife, Bostalsee e Völklinger Hütte) e painel mais curto. O programa agora abre no tamanho completo.",
+  "en": "New Saarland (Germany) group: 5 themes with real photos in the badge (two Eurasian otters, Saarschleife, Bostalsee and Völklinger Hütte) and a shorter panel. The program now opens in full size.",
+  "de": "Neue Gruppe Saarland: 5 Themen mit echten Fotos im Abzeichen (zwei Fischotter, Saarschleife, Bostalsee und Völklinger Hütte) und kürzerem Feld. Das Programm startet jetzt in voller Größe.",
+  "es": "Nuevo grupo Sarre (Saarland), Alemania: 5 temas con fotos reales en el sello (dos nutrias europeas, Saarschleife, Bostalsee y Völklinger Hütte) y panel más corto. El programa ahora abre en tamaño completo."
  }
 }
